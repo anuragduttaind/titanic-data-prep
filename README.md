@@ -5,6 +5,7 @@ A data preparation pipeline for the Titanic passenger dataset. It turns the raw 
 <p align="center">
   <img src="images/numerical-features-boxplot.png" alt="Boxplot of the numerical features before outlier removal" width="600">
 </p>
+
 ## Overview
 The Titanic dataset has one row per passenger (891 rows, 12 columns), with details such as class, sex, age, family size, fare and port of embarkation. The target column for a later model is `Survived` (0 = did not survive, 1 = survived). This project covers the preprocessing steps only. It does not train a model yet.
 
@@ -34,7 +35,6 @@ titanic-data-prep/
 │   └── numerical-features-boxplot.png
 ├── notebooks/
 │   └── titanic-data-preprocessing.ipynb
-├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
